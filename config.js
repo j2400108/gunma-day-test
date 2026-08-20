@@ -5,12 +5,12 @@
 // Project ID（プロジェクトの識別子。20文字くらいの英数字）
 // ダッシュボードを開いているときのURLにも入っています
 //   https://supabase.com/dashboard/project/★ここ★
-const SUPABASE_PROJECT_ID = "ここにProject IDを貼り付け";
+const SUPABASE_PROJECT_ID = "jorvdvqbotivdjdrpxfl";
 
 // Publishable key（sb_publishable_... で始まる文字列）
 // 取得場所：Supabase ダッシュボード → Settings → API Keys
 // ※ 古いプロジェクトでは「anon public」キーと表示されます
-const SUPABASE_KEY = "ここにPublishable keyを貼り付け";
+const SUPABASE_KEY = "sb_publishable_DrQYCGdpgGlpPGS7Li7Niw_jo5j6IwV";
 
 // このキーはブラウザに配られる公開鍵です。秘密ではありません。
 // データを守っているのは鍵ではなく、setup.sql で設定した RLS（行レベルセキュリティ）です。
